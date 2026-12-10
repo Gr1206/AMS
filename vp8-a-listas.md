@@ -1,4 +1,4 @@
-CONGELADO — ciclo 5 — excesso: 0 — erro: 0 — omissão: 0
+CONGELADO — ciclo 6 — excesso: 0 — erro: 0 — omissão: 0
 
 ## Dentro
 
@@ -66,7 +66,7 @@ CONGELADO — ciclo 5 — excesso: 0 — erro: 0 — omissão: 0
 
 - **S6** de: T11 para: T12. Pool: P2. Condição: nenhuma. Frase: vp8-0.md, «o R&R solicita à Xmiddle a reserva de um compartimento seguro e emite uma autorização para o utilizador depositar o aparelho». Porque: o «e» liga os dois atos seguidos do serviço, depois da aceitação. Sem esta sequência a autorização não fica depois do pedido de reserva.
 
-- **S7** de: T14 para: T15. Pool: P4. Condição: nenhuma. Frase: vp8-0.md, «entre a Xstation e a oficina do técnico» e «recolha de PACKs nas Xstations, entrega aos técnicos». Porque: a ida ordena a recolha na Xstation antes da entrega na oficina. A «respetiva devolução» da mesma enumeração não é o passo seguinte: a lista de estados põe a volta depois de Em Reparação.
+- **S7** de: T14 para: T15. Pool: P4. Condição: nenhuma. Frase: vp8-0.md, «entre a Xstation e a oficina» e «recolha de PACKs nas Xstations, entrega aos técnicos». Porque: a ida ordena a recolha na Xstation antes da entrega na oficina. A «respetiva devolução» da mesma enumeração não é o passo seguinte: a lista de estados põe a volta depois de Em Reparação.
 
 - **S8** de: G1 para: T8. Pool: P3. Condição: «não tiver reparação viável». Frase: vp8-0.md, US11, «se o equipamento não tiver reparação viável, quero registar a impossibilidade técnica». Porque: o «se» ordena este ramo até ao registo que já existe.
 
@@ -146,19 +146,59 @@ CONGELADO — ciclo 5 — excesso: 0 — erro: 0 — omissão: 0
 
 - **F19** nome: recusar o pedido e reatribuir a outro técnico. Frase: vp8-0.md, US03, «recusar justificadamente um pedido atribuído, para que o R&R o reatribua automaticamente a outro técnico». Razão: irrelevante para a pergunta.
 
-## Dúvidas
+- **F20** nome: libertação da Xstation. Frase: UoD, «Uma vez confirmada, a reserva mantém-se exclusiva até que o serviço liberte a estação ou seja terminada nos termos aplicáveis, designadamente por efeito de regras LEX» e «são da exclusiva responsabilidade desse serviço». Razão: A libertação da Xstation pelo R&R, ou o termo da reserva por regras LEX, fica fora dos fluxos deste pedido; os três fins são fins do pedido.
 
-- **D1** elemento: libertação da Xstation. Fora do desenho. O que ficou por fixar: o momento em que o serviço a liberta. O UoD diz que a reserva dura até o serviço a libertar ou até ser terminada por regras LEX, e que esse momento é da responsabilidade do serviço. O vp8-0 não diz qual é o momento do R&R. As tolerâncias de 24 h e de 72 h não estão identificadas como libertação. Frase: UoD, «até que o serviço liberte a estação ou seja terminada nos termos aplicáveis, designadamente por efeito de regras LEX» e «são da exclusiva responsabilidade desse serviço»; vp8-0.md, «24h para depósito após aceitação; 72h para levantamento».
+- **F21** nome: segunda Xstation de devolução. Frase: vp8-0.md, «O utilizador descreve a avaria e indica a Xstation» e «no regresso, a uma Xstation». Razão: O depósito e a devolução deste pedido usam a Xstation indicada pelo utilizador.
 
-- **D2** elemento: Xstation de depósito e Xstation de devolução. Fora do desenho. O que ficou por fixar: se são a mesma. Frase: vp8-0.md, «Xstation de preferência», «na Xstation indicada», «Xstation conveniente» e US08, «Xstation de devolução definida pelo cliente».
+- **F22** nome: pedido sem técnico. Frase: vp8-0.md, «Só depois de um técnico aceitar o pedido é que o R&R reserva, através da Xmiddle, a Xstation em exclusivo e autoriza o depósito do aparelho num PACK.» Razão: O pedido desta colaboração é um pedido aceite por um técnico.
 
-- **D3** elemento: nenhum técnico aceita. Fora do desenho. O que ficou por fixar: o desfecho. A US03 só manda reatribuir, e essa reatribuição está em F19. Frase: vp8-0.md, US03, «para que o R&R o reatribua automaticamente a outro técnico disponível sem atrasar o cliente».
-
-- **D4** elemento: reserva não confirmada. Fora do desenho. O que ficou por fixar: o desfecho do pedido. O UoD admite que a confirmação dependa das regras LEX e não diz o que acontece ao pedido quando a reserva não se confirma. O vp8-0 não o diz. Frase: UoD, «a confirmação pode depender, nomeadamente, das regras LEX aplicáveis. Uma vez confirmada, a reserva mantém-se exclusiva».
+- **F23** nome: reserva não confirmada. Frase: UoD, «a confirmação pode depender, nomeadamente, das regras LEX aplicáveis. Uma vez confirmada, a reserva mantém-se exclusiva». Razão: Neste pedido, a reserva pedida à Xmiddle confirma-se e segue-se a autorização de depósito.
 
 ## Nota
 
-Âmbito: um pedido de reparação do Repair & Retrieve, da submissão até um desfecho, com a ida, a volta, o orçamento e o pedido de reserva da Xstation à Xmiddle em caixa-negra. Pressupostos: a Xstation não é participante; o transporte é só do operador logístico; a Xmiddle não tem processo interno; a submissão é a tarefa T1, sem evento de início à parte; o aparelho só entra na Xstation depois de um técnico aceitar. Omissões não evidentes: F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F14, F15, F16, F19. Relação com as outras vistas: a coerência com o VP8-0 e com os restantes viewpoints fica para uma passagem posterior. Dúvidas em aberto, fora do desenho: D1, D2, D3, D4.
+Âmbito: um pedido de reparação do Repair & Retrieve, da submissão até um desfecho, com a ida, a volta, o orçamento e o pedido de reserva da Xstation à Xmiddle em caixa-negra. Pressupostos: a Xstation não é participante; o transporte é só do operador logístico; a Xmiddle não tem processo interno; a submissão é a tarefa T1, sem evento de início à parte; o aparelho só entra na Xstation depois de um técnico aceitar; a libertação da Xstation pelo R&R, ou o termo da reserva por regras LEX, fica fora dos fluxos deste pedido, e os três fins são fins do pedido; o depósito e a devolução deste pedido usam a Xstation indicada pelo utilizador; o pedido desta colaboração é um pedido aceite por um técnico; neste pedido, a reserva pedida à Xmiddle confirma-se e segue-se a autorização de depósito. Omissões não evidentes: F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F14, F15, F16, F19, F20, F21, F22, F23. Relação com as outras vistas: a coerência com o VP8-0 e com os restantes viewpoints fica para uma passagem posterior.
+
+## Decisões
+
+### D1 — libertação da Xstation
+
+Problema: em que momento, neste pedido, a reserva exclusiva da Xstation termina.
+
+Alternativas: uma tarefa «Libertar a Xstation» na pool Repair & Retrieve, com fluxo de mensagem para a Xmiddle, depois do levantamento e depois da escolha entre devolução e reciclagem; ou o ato fora do diagrama.
+
+Vencedora: fica de fora. A pergunta da vista é a colaboração até um fim. O Texto não escreve o momento, e o universo de discurso entrega as circunstâncias da libertação ao serviço. Desenhar o ato fixaria um momento que nenhuma das duas fontes dá.
+
+Consequências: aceita-se que o termo da reserva exclusiva não se vê. Os três fins não são essa libertação, e o termo por regras LEX também não está desenhado. Nenhuma frase do Texto fica falsa. Não entra duração.
+
+### D2 — Xstation de depósito e Xstation de devolução
+
+Problema: se o depósito e a devolução deste pedido usam a mesma Xstation.
+
+Alternativas: a reserva já desenhada é a da Xstation indicada, e a ida e a volta correm nessa reserva; ou a identidade da estação fica fora do desenho.
+
+Vencedora: fica de fora. As duas leituras afirmam a mesma estação. A vista já tem uma reserva e não tem um segundo pedido. Desenhar a identidade não acrescenta um fluxo; uma segunda estação é que o exigiria, e o Texto não o escreve.
+
+Consequências: aceita-se que, se o regresso fosse outra máquina, faltariam a segunda reserva à Xmiddle e a escolha dessa estação. T16 mantém o nome; «Xstation de devolução» é a estação que o utilizador indicou. «A uma Xstation», no Texto, não fica falsa: lê-se como essa estação.
+
+### D3 — nenhum técnico aceita
+
+Problema: qual é o fim do pedido quando nenhum técnico o aceita.
+
+Alternativas: um gateway exclusivo na pool Técnico e um evento de fim «Pedido sem técnico» na pool Utilizador; ou a vista limitada ao pedido que um técnico aceita.
+
+Vencedora: fica de fora. O Texto só encadeia a reserva e o depósito à aceitação. Um fim para a falta de aceitação — espera, cancelamento ou reatribuição — seria um desfecho que o Texto não escreve. A reatribuição continua em F19.
+
+Consequências: aceita-se que, entre a submissão e a aceitação, não há outra saída. Um pedido que nenhum técnico aceita não tem fim neste diagrama. Nenhuma frase do Texto fica falsa.
+
+### D4 — reserva não confirmada
+
+Problema: qual é o fim do pedido quando a reserva pedida à Xmiddle não se confirma.
+
+Alternativas: uma tarefa e um gateway exclusivo entre «Solicitar reserva» e «Emitir autorização de depósito», com um evento de fim «Pedido sem reserva»; ou este pedido como um pedido cuja reserva se confirma.
+
+Vencedora: fica de fora. O Texto liga a reserva exclusiva e a autorização de depósito, e não descreve o contrário. A dependência das regras LEX fica na Xmiddle em caixa-negra. O fim negativo seria um desfecho que nem o Texto nem o universo de discurso escrevem.
+
+Consequências: aceita-se que uma reserva recusada ou pendente não tem fim na vista. De «Solicitar reserva» a «Emitir autorização de depósito» lê-se a confirmação já obtida, sem mensagem de regresso da Xmiddle. Nenhuma frase do Texto fica falsa.
 
 ## Diário
 
@@ -187,3 +227,5 @@ EX4, conflito com X4, T10 sair, excesso. Ciclo 3: vp8-0.md, «Concluído o proce
 Por fechar: EX1, EX2, EX3, EX4.
 
 Ciclo 5. Os quatro conflitos ficam em Dentro; as dúvidas que permanecem são as quatro de cima.
+
+Ciclo 6. As quatro dúvidas foram decididas.
