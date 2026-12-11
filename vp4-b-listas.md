@@ -690,6 +690,18 @@ Relação com as outras vistas: a coerência com o VP4-A e com os restantes view
 
 Dúvidas em aberto: nenhuma.
 
+# Nota de entrega
+
+Âmbito: informação de uma Xmiddle sobre as Xstation que regista, os OWNER, os SERVEX autorizados, as jurisdições LEX e os Xlex, as bases e as equipas, os planos e as suas ações, as PACK que um comando refere, o compartimento ou a plataforma de encaminhamento, e os eventos e comandos trocados. A Xmiddle não é uma classe: o diagrama é a informação de uma só. O Xlex fica black-box quanto à técnica das regras.
+
+Pressupostos: cada Xstation deste diagrama está registada nesta Xmiddle; outras Xmiddle não se representam. Um Xlex aplica-se a Xstation, a SERVEX ou a ambos, e não fica sem nenhum dos dois. Uma Xstation sem Xlex válido não pode ser usada por nenhum SERVEX. O comando de encaminhamento nomeia um compartimento ou a plataforma Xstation-pick. Durante os testes não se aplicam regras Xlex; esse período, tal como a indisponibilidade e a manutenção, distingue-se por eventos da Xstation, e a reserva exclusiva distingue livre de reservada. A missão não é conceito: o plano dirige-se a uma Xstation e é recebido por uma equipa. Entre os SERVEX, só o SAV utiliza as equipas. Navegabilidade por especificar.
+
+Omissões não evidentes: os componentes internos da Xmiddle e a representação digital de cada Xstation; o utilizador, a Encomenda, a Encomenda de Serviço, o plano do SAV e a organização interna desse serviço; a mensagem, a estrutura operacional distinta das suas bases e equipas, e o protocolo de teste; os módulos locais da Xstation e o objeto ainda não aceite como PACK; outras Xmiddle, a entidade de governação, as pessoas e o veículo da equipa, e as interfaces de comunicação.
+
+Relação com as outras vistas: a coerência com os casos de utilização da Xmiddle e com as restantes vistas fica para uma passagem posterior.
+
+Questões em aberto: nenhuma.
+
 # Diário
 
 Ciclo 0. Primeira versão. Contagens por preencher.
