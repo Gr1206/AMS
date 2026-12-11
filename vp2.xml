@@ -1,0 +1,832 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opengroup.org/xsd/archimate/3.0/ http://www.opengroup.org/xsd/archimate/3.1/archimate3_Diagram.xsd" identifier="id-540a99f6e16f46d1bb73f0d4cee18fa3">
+  <name xml:lang="pt">(new model)</name>
+  <elements>
+    <element identifier="id-be9045d19a2442b5bf3cf5a0fe444f33" xsi:type="CourseOfAction">
+      <name xml:lang="pt">Course of Action</name>
+    </element>
+    <element identifier="id-5eb18acca9204aa7b5d4940641920f60" xsi:type="BusinessActor">
+      <name xml:lang="pt">Business Actor</name>
+    </element>
+    <element identifier="id-654fb618ca014cd694552e1fdf0d7561" xsi:type="BusinessObject">
+      <name xml:lang="pt">Business Object</name>
+    </element>
+    <element identifier="id-afc9a29b658c4b3ca9a88b2624ef4ca6" xsi:type="BusinessCollaboration">
+      <name xml:lang="pt">Business Collaboration</name>
+    </element>
+    <element identifier="id-90bdb2115ef74e56910868dc311280a8" xsi:type="BusinessService">
+      <name xml:lang="pt" />
+    </element>
+    <element identifier="id-100db196ab0740eaba561e31d3057eae" xsi:type="BusinessActor">
+      <name xml:lang="pt">Xoperation-team</name>
+    </element>
+    <element identifier="id-0b8e0f00423643fcad5de4dac9748f91" xsi:type="BusinessRole">
+      <name xml:lang="pt">Business Role</name>
+    </element>
+    <element identifier="id-32dc3d01c22641d293479109560a1857" xsi:type="BusinessRole">
+      <name xml:lang="pt">Business Role</name>
+    </element>
+    <element identifier="id-372b47e1ab81445ab9aa0e9fa689f35b" xsi:type="BusinessActor">
+      <name xml:lang="pt">Operadores Logísticos</name>
+    </element>
+    <element identifier="id-4d514e5f11cc4a26af2eea2213215dcd" xsi:type="BusinessInterface">
+      <name xml:lang="pt">XStation</name>
+    </element>
+    <element identifier="id-8889081149c04daa83e13e88cd9310e3" xsi:type="BusinessService">
+      <name xml:lang="pt">Xmiddle</name>
+    </element>
+    <element identifier="id-1c260ca7855945aaa33f8ff9d4a13fd1" xsi:type="BusinessActor">
+      <name xml:lang="pt">XOperation</name>
+    </element>
+    <element identifier="id-1f0084a3cea24fe99793d8a18d07de7b" xsi:type="BusinessActor">
+      <name xml:lang="pt">SERVEX</name>
+    </element>
+    <element identifier="id-28838139a0e647058e41cda11ef84d07" xsi:type="BusinessActor">
+      <name xml:lang="pt">SAV</name>
+    </element>
+    <element identifier="id-1af6d449382747b9add75bfec2bfb320" xsi:type="ApplicationService">
+      <name xml:lang="pt" />
+    </element>
+    <element identifier="id-bf89510c8dd846d48d91ff71408f4210" xsi:type="DataObject">
+      <name xml:lang="pt">Data Object</name>
+    </element>
+    <element identifier="id-41ccb6ed51a14783a2bed4b7aa965c1a" xsi:type="ApplicationComponent">
+      <name xml:lang="pt">Xoperation-app</name>
+    </element>
+    <element identifier="id-b64c2c55b45b401991cc35b6e23075ee" xsi:type="ApplicationService">
+      <name xml:lang="pt">Integração e gestão autorizada</name>
+    </element>
+    <element identifier="id-2cab301edb764c8bb75376e258f15712" xsi:type="DataObject">
+      <name xml:lang="pt">Xstation-COMM</name>
+    </element>
+    <element identifier="id-76bbf51e391d4d38995457e0567deb4b" xsi:type="ApplicationComponent">
+      <name xml:lang="pt">Xstation-COMM</name>
+    </element>
+    <element identifier="id-149cfc561c3e4a11819bcbd589af1fd1" xsi:type="ApplicationComponent">
+      <name xml:lang="pt">Xstation-SOFT</name>
+    </element>
+    <element identifier="id-62ddf4ed8dae406cbef251fb818486e1" xsi:type="ApplicationCollaboration">
+      <name xml:lang="pt">Application Collaboration</name>
+    </element>
+    <element identifier="id-7d6fef314b14421aabf3c200d5a88943" xsi:type="ApplicationComponent">
+      <name xml:lang="pt">Xmiddle-core</name>
+    </element>
+    <element identifier="id-996b15ba48da4d4babb7d20681bb7202" xsi:type="ApplicationInterface">
+      <name xml:lang="pt">Xstation Interface</name>
+    </element>
+    <element identifier="id-892338d33cac4814bc8613c548f069e0" xsi:type="ApplicationInterface">
+      <name xml:lang="pt">Xoperation Interface</name>
+    </element>
+    <element identifier="id-aeb16d97525c4948a92c7b5fed33efd9" xsi:type="ApplicationInterface">
+      <name xml:lang="pt">SERVEX Interface</name>
+    </element>
+    <element identifier="id-6ee62f53d9e147b7881142b7f5a5de7a" xsi:type="ApplicationComponent">
+      <name xml:lang="pt">Xmiddle-lex</name>
+    </element>
+    <element identifier="id-e240a3e1cfce4341a9290d9f748be678" xsi:type="ApplicationComponent">
+      <name xml:lang="pt">Xmiddle-smart</name>
+    </element>
+    <element identifier="id-4465db5553ca48c9987f2a61a793ae77" xsi:type="ApplicationComponent">
+      <name xml:lang="pt">SAVcore</name>
+    </element>
+    <element identifier="id-264f38f1f0e54c78990b940830846742" xsi:type="ApplicationComponent">
+      <name xml:lang="pt">R&amp;Rcore</name>
+    </element>
+    <element identifier="id-6ddc814fcb684c4692b81035f67d6b99" xsi:type="ApplicationService">
+      <name xml:lang="pt">Integração e gestão autorizada com Xstation</name>
+    </element>
+    <element identifier="id-8baab1545fc84e0b9b12fc946b3cd7b6" xsi:type="ApplicationService">
+      <name xml:lang="pt">Integração e gestão autorizada com Xoperation</name>
+    </element>
+    <element identifier="id-8d4fe671ed0b4d3199f97558d8846b91" xsi:type="ApplicationService">
+      <name xml:lang="pt">Integração e gestão autorizada com SERVEX</name>
+    </element>
+    <element identifier="id-e143a21ae7d84bf9a8591e9906cdf42b" xsi:type="ApplicationComponent">
+      <name xml:lang="pt">Xmiddle</name>
+    </element>
+    <element identifier="id-08bd50fb047c4fcfbbdb3a6f31da45b3" xsi:type="ApplicationService">
+      <name xml:lang="pt">Aplicação das regras LEX</name>
+    </element>
+    <element identifier="id-8668ae621e5149d5a1633e0546223aba" xsi:type="Node">
+      <name xml:lang="pt">Node</name>
+    </element>
+    <element identifier="id-c6777fe207424cb1a02239c84e32b294" xsi:type="TechnologyService">
+      <name xml:lang="pt">Execução local de aplicações</name>
+    </element>
+    <element identifier="id-764db9dc0b164be0994464c7a34139a2" xsi:type="Node">
+      <name xml:lang="pt">Node</name>
+    </element>
+    <element identifier="id-78d192e8d9bb43e78ec8d4e21aaf2586" xsi:type="SystemSoftware">
+      <name xml:lang="pt">System Software</name>
+    </element>
+    <element identifier="id-6dbf8e4c3a4a4833b46a75aa00022e31" xsi:type="Node">
+      <name xml:lang="pt">Node</name>
+    </element>
+    <element identifier="id-0528d4a6b0364210ac62b266f5f4ec15" xsi:type="Node">
+      <name xml:lang="pt">Node</name>
+    </element>
+    <element identifier="id-17e587a9243a4ce1952010ee65a35b63" xsi:type="Artifact">
+      <name xml:lang="pt">Artifact</name>
+    </element>
+    <element identifier="id-ffd20ca70c7848eab3765ec82d728f03" xsi:type="Node">
+      <name xml:lang="pt">Node</name>
+    </element>
+    <element identifier="id-ca76cfb1c63a4838b9df6593fcb04077" xsi:type="Facility">
+      <name xml:lang="pt">Facility</name>
+    </element>
+    <element identifier="id-f5c28a20cf9648be8bf7d239e4f5da75" xsi:type="TechnologyInterface">
+      <name xml:lang="pt">Technology Interface</name>
+    </element>
+    <element identifier="id-7158882a8ec84bf4bb18bccfee373686" xsi:type="Path">
+      <name xml:lang="pt">Path</name>
+    </element>
+    <element identifier="id-884dffbb20064f3e944f2c22c4593520" xsi:type="Node">
+      <name xml:lang="pt">Node</name>
+    </element>
+    <element identifier="id-0a0a58f004754a0f96ef6113a5c3563f" xsi:type="Device">
+      <name xml:lang="pt">Xstation-PROC</name>
+    </element>
+    <element identifier="id-b3e9121e61a343f2aec85a2dad5156ca" xsi:type="Equipment">
+      <name xml:lang="pt">Xstation</name>
+    </element>
+    <element identifier="id-a2bf55a1bd9f4944a57be8f653349cb4" xsi:type="Stakeholder">
+      <name xml:lang="pt">Stakeholder</name>
+    </element>
+    <element identifier="id-ddc126312e2e4556a2f164ac0dfbcad9" xsi:type="Stakeholder">
+      <name xml:lang="pt">Stakeholder</name>
+    </element>
+    <element identifier="id-d77ac63f374e4996bb3e34edac813f51" xsi:type="Driver">
+      <name xml:lang="pt">Driver</name>
+    </element>
+    <element identifier="id-cfde4d0976bf4c1bbbf2eff019893d3e" xsi:type="Meaning">
+      <name xml:lang="pt">Meaning</name>
+    </element>
+    <element identifier="id-ca08eee4af834802a842d667f8628a3d" xsi:type="Grouping">
+      <name xml:lang="pt">eXange</name>
+    </element>
+    <element identifier="id-0ee246c699b340978363f129ddc3c161" xsi:type="Grouping">
+      <name xml:lang="pt">XSYS</name>
+    </element>
+    <element identifier="id-856e9170bb1a46fa82acdd59e1cff371" xsi:type="Grouping">
+      <name xml:lang="pt">Grouping</name>
+    </element>
+    <element identifier="id-3cd002e6ba5e46f69b439dc872dabe0b" xsi:type="Grouping">
+      <name xml:lang="pt">Grouping</name>
+    </element>
+    <element identifier="id-10596c9e738b4bf2a3293527e8676fde" xsi:type="Grouping">
+      <name xml:lang="pt">Grouping</name>
+    </element>
+    <element identifier="id-9fac0475191a4457a4fdc8ac20d81b79" xsi:type="Grouping">
+      <name xml:lang="pt">Xstation</name>
+    </element>
+    <element identifier="id-0737dd06f92346a49e20e908dbf4adfa" xsi:type="Grouping">
+      <name xml:lang="pt">Xmiddle</name>
+    </element>
+    <element identifier="id-50d6e3bca1fd45d398c67c10ef26b33c" xsi:type="Grouping">
+      <name xml:lang="pt">Xoperation</name>
+    </element>
+    <element identifier="id-68aebc5cea0d4badbe4254b745a9fb97" xsi:type="Grouping">
+      <name xml:lang="pt">SERVEXs</name>
+    </element>
+    <element identifier="id-d5c24b30b4304e8dbe01a714166cb470" xsi:type="Grouping">
+      <name xml:lang="pt">XSYS</name>
+    </element>
+    <element identifier="id-da48b290e515470896c848e64172acfe" xsi:type="Grouping">
+      <name xml:lang="pt">Legenda:Amarelo: Elementos de negócioAzul: Elementos aplicacionaisVerde: Elementos tecnológicos···▷  Realization───&gt;  Serving- -▶  Flow</name>
+    </element>
+    <element identifier="id-1157f19c31874feb80d35261a668d3ef" xsi:type="Grouping">
+      <name xml:lang="pt">SAV</name>
+    </element>
+    <element identifier="id-779ce23f39df415b89398d203cfb0500" xsi:type="Grouping">
+      <name xml:lang="pt">R&amp;R (SERVEX proposto)</name>
+    </element>
+  </elements>
+  <relationships>
+    <relationship identifier="id-80cee6aa57284492ab4f833a067f00d0" source="id-5eb18acca9204aa7b5d4940641920f60" target="id-654fb618ca014cd694552e1fdf0d7561" xsi:type="Access" accessType="Write" />
+    <relationship identifier="id-4dacdc4986b24d1f9a2e488c1a5ea72c" source="id-5eb18acca9204aa7b5d4940641920f60" target="id-afc9a29b658c4b3ca9a88b2624ef4ca6" xsi:type="Flow" />
+    <relationship identifier="id-932a03709f59415a878a569621100584" source="id-5eb18acca9204aa7b5d4940641920f60" target="id-8668ae621e5149d5a1633e0546223aba" xsi:type="Flow" />
+    <relationship identifier="id-94c1a6d45cb843caa0c16b69af7d1c88" source="id-100db196ab0740eaba561e31d3057eae" target="id-41ccb6ed51a14783a2bed4b7aa965c1a" xsi:type="Triggering" />
+    <relationship identifier="id-e38de85f2d7a44bd88b8a66b46a8eff4" source="id-41ccb6ed51a14783a2bed4b7aa965c1a" target="id-100db196ab0740eaba561e31d3057eae" xsi:type="Serving" />
+    <relationship identifier="id-8838ba9d67814034b1e86d0ffc3f219b" source="id-b64c2c55b45b401991cc35b6e23075ee" target="id-41ccb6ed51a14783a2bed4b7aa965c1a" xsi:type="Serving" />
+    <relationship identifier="id-99fdd09091354742af7a0480f029d379" source="id-b64c2c55b45b401991cc35b6e23075ee" target="id-2cab301edb764c8bb75376e258f15712" xsi:type="Access" accessType="Write" />
+    <relationship identifier="id-623f5cac0c3f4de9bcd91eecdb828b2d" source="id-b64c2c55b45b401991cc35b6e23075ee" target="id-76bbf51e391d4d38995457e0567deb4b" xsi:type="Serving" />
+    <relationship identifier="id-322a94f46f774289bba66283d256f9cb" source="id-149cfc561c3e4a11819bcbd589af1fd1" target="id-76bbf51e391d4d38995457e0567deb4b" xsi:type="Flow">
+      <name xml:lang="pt">Eventos da Xstation</name>
+    </relationship>
+    <relationship identifier="id-343e6d2e699648b9b11cb9699b406762" source="id-76bbf51e391d4d38995457e0567deb4b" target="id-149cfc561c3e4a11819bcbd589af1fd1" xsi:type="Flow">
+      <name xml:lang="pt">Comandos da Xmiddle</name>
+    </relationship>
+    <relationship identifier="id-9d7ac448960a42e3b0585367db0dc264" source="id-c6777fe207424cb1a02239c84e32b294" target="id-149cfc561c3e4a11819bcbd589af1fd1" xsi:type="Serving" />
+    <relationship identifier="id-d9408e7cfbfe48c38b4527b278648c2a" source="id-7d6fef314b14421aabf3c200d5a88943" target="id-996b15ba48da4d4babb7d20681bb7202" xsi:type="Aggregation" />
+    <relationship identifier="id-8c52f02e0739475193dca255ba93fb70" source="id-7d6fef314b14421aabf3c200d5a88943" target="id-892338d33cac4814bc8613c548f069e0" xsi:type="Aggregation" />
+    <relationship identifier="id-2ae632964f8c41bb92347826fb6fb683" source="id-7d6fef314b14421aabf3c200d5a88943" target="id-aeb16d97525c4948a92c7b5fed33efd9" xsi:type="Aggregation" />
+    <relationship identifier="id-402ac489eb4d4a5ea3c85c8faec42c9b" source="id-6ee62f53d9e147b7881142b7f5a5de7a" target="id-7d6fef314b14421aabf3c200d5a88943" xsi:type="Serving" />
+    <relationship identifier="id-940c535a84bd4dbda935b4c235851615" source="id-e240a3e1cfce4341a9290d9f748be678" target="id-7d6fef314b14421aabf3c200d5a88943" xsi:type="Flow">
+      <name xml:lang="pt">Xoperation-plan</name>
+    </relationship>
+    <relationship identifier="id-38ff39c1ddc940d099b4a2f49f2ccc68" source="id-7d6fef314b14421aabf3c200d5a88943" target="id-e143a21ae7d84bf9a8591e9906cdf42b" xsi:type="Flow" />
+    <relationship identifier="id-27565f484b764368bde3cb5a8e054fc6" source="id-996b15ba48da4d4babb7d20681bb7202" target="id-b64c2c55b45b401991cc35b6e23075ee" xsi:type="Assignment" />
+    <relationship identifier="id-bd61cf3ecfc944ab8bcbcd0f4659ae82" source="id-892338d33cac4814bc8613c548f069e0" target="id-b64c2c55b45b401991cc35b6e23075ee" xsi:type="Assignment" />
+    <relationship identifier="id-32633d10ced549d9938875a6f7b95c03" source="id-aeb16d97525c4948a92c7b5fed33efd9" target="id-b64c2c55b45b401991cc35b6e23075ee" xsi:type="Assignment" />
+    <relationship identifier="id-bb7f980647ad4c209d8cef8967f7008f" source="id-0a0a58f004754a0f96ef6113a5c3563f" target="id-c6777fe207424cb1a02239c84e32b294" xsi:type="Triggering" />
+    <relationship identifier="id-cf1b856484224ceab917c14e77f44547" source="id-0a0a58f004754a0f96ef6113a5c3563f" target="id-c6777fe207424cb1a02239c84e32b294" xsi:type="Realization" />
+    <relationship identifier="id-8db1579e2323402c9ac7f1ecd2ad45f7" source="id-b64c2c55b45b401991cc35b6e23075ee" target="id-4465db5553ca48c9987f2a61a793ae77" xsi:type="Serving" />
+    <relationship identifier="id-4698a98c6f3d4bdf9997f002fdb4dc40" source="id-b64c2c55b45b401991cc35b6e23075ee" target="id-264f38f1f0e54c78990b940830846742" xsi:type="Serving" />
+    <relationship identifier="id-63573fcbe7f843a2b0b66b6cd2aeffc5" source="id-264f38f1f0e54c78990b940830846742" target="id-372b47e1ab81445ab9aa0e9fa689f35b" xsi:type="Serving" />
+    <relationship identifier="id-6ff349faab154455b6143fc02209efab" source="id-0ee246c699b340978363f129ddc3c161" target="id-8889081149c04daa83e13e88cd9310e3" xsi:type="Composition" />
+    <relationship identifier="id-859a0954df6545f6b6d7ea4aa683fc46" source="id-0ee246c699b340978363f129ddc3c161" target="id-4d514e5f11cc4a26af2eea2213215dcd" xsi:type="Composition" />
+    <relationship identifier="id-8f83f37b4db84c5c961dde6ccdc956c1" source="id-ca08eee4af834802a842d667f8628a3d" target="id-0ee246c699b340978363f129ddc3c161" xsi:type="Composition" />
+    <relationship identifier="id-a53ca6ee37884b7cbb350ae108262d4a" source="id-ca08eee4af834802a842d667f8628a3d" target="id-28838139a0e647058e41cda11ef84d07" xsi:type="Aggregation" />
+    <relationship identifier="id-4de919093fb842a8b17a6f90f56fec6d" source="id-0ee246c699b340978363f129ddc3c161" target="id-1f0084a3cea24fe99793d8a18d07de7b" xsi:type="Serving" />
+    <relationship identifier="id-0514b20756a545e3b017b5aa66b4db93" source="id-ca08eee4af834802a842d667f8628a3d" target="id-1f0084a3cea24fe99793d8a18d07de7b" xsi:type="Aggregation" />
+    <relationship identifier="id-d699a6f4c3c04063b19cb8339f33d335" source="id-0ee246c699b340978363f129ddc3c161" target="id-1c260ca7855945aaa33f8ff9d4a13fd1" xsi:type="Composition" />
+    <relationship identifier="id-bb887ff73edd47bbb1c4ba91caa696f2" source="id-0ee246c699b340978363f129ddc3c161" target="id-28838139a0e647058e41cda11ef84d07" xsi:type="Serving" />
+    <relationship identifier="id-2c3443c67e404181bd90c92a194037a0" source="id-0737dd06f92346a49e20e908dbf4adfa" target="id-8baab1545fc84e0b9b12fc946b3cd7b6" xsi:type="Composition" />
+    <relationship identifier="id-3c2cf9939a1f40c0896fa7802a0ee535" source="id-0737dd06f92346a49e20e908dbf4adfa" target="id-6ddc814fcb684c4692b81035f67d6b99" xsi:type="Composition" />
+    <relationship identifier="id-958f671388894260952597ce948053e4" source="id-0737dd06f92346a49e20e908dbf4adfa" target="id-8d4fe671ed0b4d3199f97558d8846b91" xsi:type="Composition" />
+    <relationship identifier="id-100702e432e34a8892f72e8c2801990f" source="id-996b15ba48da4d4babb7d20681bb7202" target="id-8baab1545fc84e0b9b12fc946b3cd7b6" xsi:type="Assignment" />
+    <relationship identifier="id-9078a4ad162543e3a1ee5dcaf6a62729" source="id-892338d33cac4814bc8613c548f069e0" target="id-6ddc814fcb684c4692b81035f67d6b99" xsi:type="Assignment" />
+    <relationship identifier="id-68ccc7558cf34ca3bb9b2165c8216691" source="id-aeb16d97525c4948a92c7b5fed33efd9" target="id-8d4fe671ed0b4d3199f97558d8846b91" xsi:type="Assignment" />
+    <relationship identifier="id-e4720a07ca974f07a0493c3290b58d5c" source="id-996b15ba48da4d4babb7d20681bb7202" target="id-6ddc814fcb684c4692b81035f67d6b99" xsi:type="Assignment" />
+    <relationship identifier="id-83cca87981954a759e59074d882f1040" source="id-892338d33cac4814bc8613c548f069e0" target="id-8baab1545fc84e0b9b12fc946b3cd7b6" xsi:type="Assignment" />
+    <relationship identifier="id-069d8e772a0e43a490d5053111087f3c" source="id-6ddc814fcb684c4692b81035f67d6b99" target="id-76bbf51e391d4d38995457e0567deb4b" xsi:type="Triggering" />
+    <relationship identifier="id-951bdcb4c9a1432a9fddcd7f91424e3e" source="id-8baab1545fc84e0b9b12fc946b3cd7b6" target="id-41ccb6ed51a14783a2bed4b7aa965c1a" xsi:type="Triggering" />
+    <relationship identifier="id-8476bfe157044c68b1dfe4050ce37597" source="id-8d4fe671ed0b4d3199f97558d8846b91" target="id-4465db5553ca48c9987f2a61a793ae77" xsi:type="Triggering" />
+    <relationship identifier="id-f466a1964794455a8af36fdcd8045fa7" source="id-d5c24b30b4304e8dbe01a714166cb470" target="id-e143a21ae7d84bf9a8591e9906cdf42b" xsi:type="Composition" />
+    <relationship identifier="id-d86ad356f0f844b48b04ce207a588bb4" source="id-e143a21ae7d84bf9a8591e9906cdf42b" target="id-7d6fef314b14421aabf3c200d5a88943" xsi:type="Composition" />
+    <relationship identifier="id-49848ab861164cf8a5d0c356dc8c9424" source="id-996b15ba48da4d4babb7d20681bb7202" target="id-76bbf51e391d4d38995457e0567deb4b" xsi:type="Triggering" />
+    <relationship identifier="id-250aacb0576a40c6bd1138ea72bc641f" source="id-892338d33cac4814bc8613c548f069e0" target="id-41ccb6ed51a14783a2bed4b7aa965c1a" xsi:type="Serving" />
+    <relationship identifier="id-fd83aad90bc5477da99e4295aa49a978" source="id-aeb16d97525c4948a92c7b5fed33efd9" target="id-4465db5553ca48c9987f2a61a793ae77" xsi:type="Serving" />
+    <relationship identifier="id-c5d2309eca0445169ecdf9e0d16bf51a" source="id-aeb16d97525c4948a92c7b5fed33efd9" target="id-264f38f1f0e54c78990b940830846742" xsi:type="Serving">
+      <name xml:lang="pt">Reserva e libertação da Xstation</name>
+    </relationship>
+    <relationship identifier="id-de82d59b7032469fb7660d216e9348e0" source="id-d5c24b30b4304e8dbe01a714166cb470" target="id-b3e9121e61a343f2aec85a2dad5156ca" xsi:type="Composition" />
+    <relationship identifier="id-a8dd2f39cb3f4fc2ac62c58f4c6a94ee" source="id-e143a21ae7d84bf9a8591e9906cdf42b" target="id-08bd50fb047c4fcfbbdb3a6f31da45b3" xsi:type="Assignment" />
+    <relationship identifier="id-326ca805d7384a11967c615c360ff076" source="id-6ee62f53d9e147b7881142b7f5a5de7a" target="id-08bd50fb047c4fcfbbdb3a6f31da45b3" xsi:type="Realization" />
+    <relationship identifier="id-09581f32e41e4eb5ae31520c11bf6228" source="id-08bd50fb047c4fcfbbdb3a6f31da45b3" target="id-7d6fef314b14421aabf3c200d5a88943" xsi:type="Triggering" />
+    <relationship identifier="id-9d43ccfc41ba4313aeb39097b834adfe" source="id-68aebc5cea0d4badbe4254b745a9fb97" target="id-4465db5553ca48c9987f2a61a793ae77" xsi:type="Composition" />
+    <relationship identifier="id-eb69fc365c7c424f939f369e2f79bd5f" source="id-68aebc5cea0d4badbe4254b745a9fb97" target="id-264f38f1f0e54c78990b940830846742" xsi:type="Composition" />
+    <relationship identifier="id-3f5d91589e154cc0930e7ebac4af07ea" source="id-68aebc5cea0d4badbe4254b745a9fb97" target="id-372b47e1ab81445ab9aa0e9fa689f35b" xsi:type="Composition" />
+    <relationship identifier="id-e8420be0970b439287fd6549c8adbc33" source="id-7d6fef314b14421aabf3c200d5a88943" target="id-e240a3e1cfce4341a9290d9f748be678" xsi:type="Flow">
+      <name xml:lang="pt">Informação Operacional</name>
+    </relationship>
+    <relationship identifier="id-c1e8a57591c84ea7a789d1abdfe2924c" source="id-c6777fe207424cb1a02239c84e32b294" target="id-76bbf51e391d4d38995457e0567deb4b" xsi:type="Triggering" />
+    <relationship identifier="id-40b7fe044f1a4551baf68cabaf6f4da1" source="id-996b15ba48da4d4babb7d20681bb7202" target="id-76bbf51e391d4d38995457e0567deb4b" xsi:type="Serving" />
+    <relationship identifier="id-f6bd2d5856b0485cbce3a099032b87dd" source="id-c6777fe207424cb1a02239c84e32b294" target="id-76bbf51e391d4d38995457e0567deb4b" xsi:type="Serving" />
+    <relationship identifier="id-b9323ebaf45e484ca1e1760892583b9e" source="id-08bd50fb047c4fcfbbdb3a6f31da45b3" target="id-7d6fef314b14421aabf3c200d5a88943" xsi:type="Serving" />
+    <relationship identifier="id-7b3c33ae44b84fc4a2c050d2c0f699b2" source="id-76bbf51e391d4d38995457e0567deb4b" target="id-76bbf51e391d4d38995457e0567deb4b" xsi:type="Flow" />
+    <relationship identifier="id-17ac063014744a13be7a379d81e51749" source="id-b3e9121e61a343f2aec85a2dad5156ca" target="id-c6777fe207424cb1a02239c84e32b294" xsi:type="Assignment" />
+    <relationship identifier="id-d7468e5407364023aa2de840a8033eae" source="id-b3e9121e61a343f2aec85a2dad5156ca" target="id-149cfc561c3e4a11819bcbd589af1fd1" xsi:type="Realization" />
+    <relationship identifier="id-2b9b163fc93b457eb7383640b1bf0683" source="id-50d6e3bca1fd45d398c67c10ef26b33c" target="id-100db196ab0740eaba561e31d3057eae" xsi:type="Composition" />
+    <relationship identifier="id-994bbe14e29e4661b6754d34f0014eb2" source="id-68aebc5cea0d4badbe4254b745a9fb97" target="id-1157f19c31874feb80d35261a668d3ef" xsi:type="Composition" />
+    <relationship identifier="id-68c8618b17a54b45a14b0bd38eda8c0d" source="id-68aebc5cea0d4badbe4254b745a9fb97" target="id-779ce23f39df415b89398d203cfb0500" xsi:type="Composition" />
+  </relationships>
+  <organizations>
+    <item>
+      <label xml:lang="pt">Strategy</label>
+      <item identifierRef="id-be9045d19a2442b5bf3cf5a0fe444f33" />
+    </item>
+    <item>
+      <label xml:lang="pt">Business</label>
+      <item identifierRef="id-5eb18acca9204aa7b5d4940641920f60" />
+      <item identifierRef="id-654fb618ca014cd694552e1fdf0d7561" />
+      <item identifierRef="id-afc9a29b658c4b3ca9a88b2624ef4ca6" />
+      <item identifierRef="id-90bdb2115ef74e56910868dc311280a8" />
+      <item identifierRef="id-100db196ab0740eaba561e31d3057eae" />
+      <item identifierRef="id-0b8e0f00423643fcad5de4dac9748f91" />
+      <item identifierRef="id-32dc3d01c22641d293479109560a1857" />
+      <item identifierRef="id-372b47e1ab81445ab9aa0e9fa689f35b" />
+      <item identifierRef="id-4d514e5f11cc4a26af2eea2213215dcd" />
+      <item identifierRef="id-8889081149c04daa83e13e88cd9310e3" />
+      <item identifierRef="id-1c260ca7855945aaa33f8ff9d4a13fd1" />
+      <item identifierRef="id-1f0084a3cea24fe99793d8a18d07de7b" />
+      <item identifierRef="id-28838139a0e647058e41cda11ef84d07" />
+    </item>
+    <item>
+      <label xml:lang="pt">Application</label>
+      <item identifierRef="id-1af6d449382747b9add75bfec2bfb320" />
+      <item identifierRef="id-bf89510c8dd846d48d91ff71408f4210" />
+      <item identifierRef="id-41ccb6ed51a14783a2bed4b7aa965c1a" />
+      <item identifierRef="id-b64c2c55b45b401991cc35b6e23075ee" />
+      <item identifierRef="id-2cab301edb764c8bb75376e258f15712" />
+      <item identifierRef="id-76bbf51e391d4d38995457e0567deb4b" />
+      <item identifierRef="id-149cfc561c3e4a11819bcbd589af1fd1" />
+      <item identifierRef="id-62ddf4ed8dae406cbef251fb818486e1" />
+      <item identifierRef="id-7d6fef314b14421aabf3c200d5a88943" />
+      <item identifierRef="id-996b15ba48da4d4babb7d20681bb7202" />
+      <item identifierRef="id-892338d33cac4814bc8613c548f069e0" />
+      <item identifierRef="id-aeb16d97525c4948a92c7b5fed33efd9" />
+      <item identifierRef="id-6ee62f53d9e147b7881142b7f5a5de7a" />
+      <item identifierRef="id-e240a3e1cfce4341a9290d9f748be678" />
+      <item identifierRef="id-4465db5553ca48c9987f2a61a793ae77" />
+      <item identifierRef="id-264f38f1f0e54c78990b940830846742" />
+      <item identifierRef="id-6ddc814fcb684c4692b81035f67d6b99" />
+      <item identifierRef="id-8baab1545fc84e0b9b12fc946b3cd7b6" />
+      <item identifierRef="id-8d4fe671ed0b4d3199f97558d8846b91" />
+      <item identifierRef="id-e143a21ae7d84bf9a8591e9906cdf42b" />
+      <item identifierRef="id-08bd50fb047c4fcfbbdb3a6f31da45b3" />
+    </item>
+    <item>
+      <label xml:lang="pt">Technology &amp; Physical</label>
+      <item identifierRef="id-8668ae621e5149d5a1633e0546223aba" />
+      <item identifierRef="id-c6777fe207424cb1a02239c84e32b294" />
+      <item identifierRef="id-764db9dc0b164be0994464c7a34139a2" />
+      <item identifierRef="id-78d192e8d9bb43e78ec8d4e21aaf2586" />
+      <item identifierRef="id-6dbf8e4c3a4a4833b46a75aa00022e31" />
+      <item identifierRef="id-0528d4a6b0364210ac62b266f5f4ec15" />
+      <item identifierRef="id-17e587a9243a4ce1952010ee65a35b63" />
+      <item identifierRef="id-ffd20ca70c7848eab3765ec82d728f03" />
+      <item identifierRef="id-ca76cfb1c63a4838b9df6593fcb04077" />
+      <item identifierRef="id-f5c28a20cf9648be8bf7d239e4f5da75" />
+      <item identifierRef="id-7158882a8ec84bf4bb18bccfee373686" />
+      <item identifierRef="id-884dffbb20064f3e944f2c22c4593520" />
+      <item identifierRef="id-0a0a58f004754a0f96ef6113a5c3563f" />
+      <item identifierRef="id-b3e9121e61a343f2aec85a2dad5156ca" />
+    </item>
+    <item>
+      <label xml:lang="pt">Motivation</label>
+      <item identifierRef="id-a2bf55a1bd9f4944a57be8f653349cb4" />
+      <item identifierRef="id-ddc126312e2e4556a2f164ac0dfbcad9" />
+      <item identifierRef="id-d77ac63f374e4996bb3e34edac813f51" />
+      <item identifierRef="id-cfde4d0976bf4c1bbbf2eff019893d3e" />
+    </item>
+    <item>
+      <label xml:lang="pt">Other</label>
+      <item identifierRef="id-ca08eee4af834802a842d667f8628a3d" />
+      <item identifierRef="id-0ee246c699b340978363f129ddc3c161" />
+      <item identifierRef="id-856e9170bb1a46fa82acdd59e1cff371" />
+      <item identifierRef="id-3cd002e6ba5e46f69b439dc872dabe0b" />
+      <item identifierRef="id-10596c9e738b4bf2a3293527e8676fde" />
+      <item identifierRef="id-9fac0475191a4457a4fdc8ac20d81b79" />
+      <item identifierRef="id-0737dd06f92346a49e20e908dbf4adfa" />
+      <item identifierRef="id-50d6e3bca1fd45d398c67c10ef26b33c" />
+      <item identifierRef="id-68aebc5cea0d4badbe4254b745a9fb97" />
+      <item identifierRef="id-d5c24b30b4304e8dbe01a714166cb470" />
+      <item identifierRef="id-da48b290e515470896c848e64172acfe" />
+      <item identifierRef="id-1157f19c31874feb80d35261a668d3ef" />
+      <item identifierRef="id-779ce23f39df415b89398d203cfb0500" />
+    </item>
+    <item>
+      <label xml:lang="pt">Relations</label>
+      <item identifierRef="id-80cee6aa57284492ab4f833a067f00d0" />
+      <item identifierRef="id-4dacdc4986b24d1f9a2e488c1a5ea72c" />
+      <item identifierRef="id-932a03709f59415a878a569621100584" />
+      <item identifierRef="id-94c1a6d45cb843caa0c16b69af7d1c88" />
+      <item identifierRef="id-e38de85f2d7a44bd88b8a66b46a8eff4" />
+      <item identifierRef="id-8838ba9d67814034b1e86d0ffc3f219b" />
+      <item identifierRef="id-99fdd09091354742af7a0480f029d379" />
+      <item identifierRef="id-623f5cac0c3f4de9bcd91eecdb828b2d" />
+      <item identifierRef="id-322a94f46f774289bba66283d256f9cb" />
+      <item identifierRef="id-343e6d2e699648b9b11cb9699b406762" />
+      <item identifierRef="id-9d7ac448960a42e3b0585367db0dc264" />
+      <item identifierRef="id-d9408e7cfbfe48c38b4527b278648c2a" />
+      <item identifierRef="id-8c52f02e0739475193dca255ba93fb70" />
+      <item identifierRef="id-2ae632964f8c41bb92347826fb6fb683" />
+      <item identifierRef="id-402ac489eb4d4a5ea3c85c8faec42c9b" />
+      <item identifierRef="id-940c535a84bd4dbda935b4c235851615" />
+      <item identifierRef="id-38ff39c1ddc940d099b4a2f49f2ccc68" />
+      <item identifierRef="id-27565f484b764368bde3cb5a8e054fc6" />
+      <item identifierRef="id-bd61cf3ecfc944ab8bcbcd0f4659ae82" />
+      <item identifierRef="id-32633d10ced549d9938875a6f7b95c03" />
+      <item identifierRef="id-bb7f980647ad4c209d8cef8967f7008f" />
+      <item identifierRef="id-cf1b856484224ceab917c14e77f44547" />
+      <item identifierRef="id-8db1579e2323402c9ac7f1ecd2ad45f7" />
+      <item identifierRef="id-4698a98c6f3d4bdf9997f002fdb4dc40" />
+      <item identifierRef="id-63573fcbe7f843a2b0b66b6cd2aeffc5" />
+      <item identifierRef="id-6ff349faab154455b6143fc02209efab" />
+      <item identifierRef="id-859a0954df6545f6b6d7ea4aa683fc46" />
+      <item identifierRef="id-8f83f37b4db84c5c961dde6ccdc956c1" />
+      <item identifierRef="id-a53ca6ee37884b7cbb350ae108262d4a" />
+      <item identifierRef="id-4de919093fb842a8b17a6f90f56fec6d" />
+      <item identifierRef="id-0514b20756a545e3b017b5aa66b4db93" />
+      <item identifierRef="id-d699a6f4c3c04063b19cb8339f33d335" />
+      <item identifierRef="id-bb887ff73edd47bbb1c4ba91caa696f2" />
+      <item identifierRef="id-2c3443c67e404181bd90c92a194037a0" />
+      <item identifierRef="id-3c2cf9939a1f40c0896fa7802a0ee535" />
+      <item identifierRef="id-958f671388894260952597ce948053e4" />
+      <item identifierRef="id-100702e432e34a8892f72e8c2801990f" />
+      <item identifierRef="id-9078a4ad162543e3a1ee5dcaf6a62729" />
+      <item identifierRef="id-68ccc7558cf34ca3bb9b2165c8216691" />
+      <item identifierRef="id-e4720a07ca974f07a0493c3290b58d5c" />
+      <item identifierRef="id-83cca87981954a759e59074d882f1040" />
+      <item identifierRef="id-069d8e772a0e43a490d5053111087f3c" />
+      <item identifierRef="id-951bdcb4c9a1432a9fddcd7f91424e3e" />
+      <item identifierRef="id-8476bfe157044c68b1dfe4050ce37597" />
+      <item identifierRef="id-f466a1964794455a8af36fdcd8045fa7" />
+      <item identifierRef="id-d86ad356f0f844b48b04ce207a588bb4" />
+      <item identifierRef="id-49848ab861164cf8a5d0c356dc8c9424" />
+      <item identifierRef="id-250aacb0576a40c6bd1138ea72bc641f" />
+      <item identifierRef="id-fd83aad90bc5477da99e4295aa49a978" />
+      <item identifierRef="id-c5d2309eca0445169ecdf9e0d16bf51a" />
+      <item identifierRef="id-de82d59b7032469fb7660d216e9348e0" />
+      <item identifierRef="id-a8dd2f39cb3f4fc2ac62c58f4c6a94ee" />
+      <item identifierRef="id-326ca805d7384a11967c615c360ff076" />
+      <item identifierRef="id-09581f32e41e4eb5ae31520c11bf6228" />
+      <item identifierRef="id-9d43ccfc41ba4313aeb39097b834adfe" />
+      <item identifierRef="id-eb69fc365c7c424f939f369e2f79bd5f" />
+      <item identifierRef="id-3f5d91589e154cc0930e7ebac4af07ea" />
+      <item identifierRef="id-e8420be0970b439287fd6549c8adbc33" />
+      <item identifierRef="id-c1e8a57591c84ea7a789d1abdfe2924c" />
+      <item identifierRef="id-40b7fe044f1a4551baf68cabaf6f4da1" />
+      <item identifierRef="id-f6bd2d5856b0485cbce3a099032b87dd" />
+      <item identifierRef="id-b9323ebaf45e484ca1e1760892583b9e" />
+      <item identifierRef="id-7b3c33ae44b84fc4a2c050d2c0f699b2" />
+      <item identifierRef="id-17ac063014744a13be7a379d81e51749" />
+      <item identifierRef="id-d7468e5407364023aa2de840a8033eae" />
+      <item identifierRef="id-2b9b163fc93b457eb7383640b1bf0683" />
+      <item identifierRef="id-994bbe14e29e4661b6754d34f0014eb2" />
+      <item identifierRef="id-68c8618b17a54b45a14b0bd38eda8c0d" />
+    </item>
+    <item>
+      <label xml:lang="pt">Views</label>
+      <item identifierRef="id-6ede3f29bf444bfe9d0b241d35ebec45" />
+    </item>
+  </organizations>
+  <views>
+    <diagrams>
+      <view identifier="id-6ede3f29bf444bfe9d0b241d35ebec45" xsi:type="Diagram">
+        <name xml:lang="pt">Default View</name>
+        <node identifier="id-68c17b733c9247b9b24a49068d96fbba" elementRef="id-d5c24b30b4304e8dbe01a714166cb470" xsi:type="Element" x="11" y="106" w="839" h="658">
+          <style>
+            <fillColor r="255" g="255" b="255" a="100" />
+            <lineColor r="92" g="92" b="92" a="100" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <node identifier="id-5718b792646b4fcfbab6dd9611d0ee58" elementRef="id-e143a21ae7d84bf9a8591e9906cdf42b" xsi:type="Element" x="312" y="152" w="516" h="422">
+            <style>
+              <fillColor r="181" g="255" b="255" a="100" />
+              <lineColor r="92" g="92" b="92" a="100" />
+              <font name="Lucida Grande" size="12">
+                <color r="0" g="0" b="0" />
+              </font>
+            </style>
+            <node identifier="id-16c0e03f355f457885f4bb13fc43a798" elementRef="id-7d6fef314b14421aabf3c200d5a88943" xsi:type="Element" x="348" y="380" w="441" h="153">
+              <style>
+                <fillColor r="181" g="255" b="255" a="100" />
+                <lineColor r="92" g="92" b="92" a="100" />
+                <font name="Lucida Grande" size="12">
+                  <color r="0" g="0" b="0" />
+                </font>
+              </style>
+              <node identifier="id-04be8a8c451d4ac288bd261cc61d8d8b" elementRef="id-996b15ba48da4d4babb7d20681bb7202" xsi:type="Element" x="372" y="452" w="120" h="55">
+                <style>
+                  <fillColor r="181" g="255" b="255" a="100" />
+                  <lineColor r="92" g="92" b="92" a="100" />
+                  <font name="Lucida Grande" size="12">
+                    <color r="0" g="0" b="0" />
+                  </font>
+                </style>
+              </node>
+              <node identifier="id-3cb8985232a94bd5a08f2fcfa2c3e59b" elementRef="id-892338d33cac4814bc8613c548f069e0" xsi:type="Element" x="516" y="452" w="120" h="55">
+                <style>
+                  <fillColor r="181" g="255" b="255" a="100" />
+                  <lineColor r="92" g="92" b="92" a="100" />
+                  <font name="Lucida Grande" size="12">
+                    <color r="0" g="0" b="0" />
+                  </font>
+                </style>
+              </node>
+              <node identifier="id-f477665f6db14e81986af1969a455cd9" elementRef="id-aeb16d97525c4948a92c7b5fed33efd9" xsi:type="Element" x="660" y="452" w="120" h="55">
+                <style>
+                  <fillColor r="181" g="255" b="255" a="100" />
+                  <lineColor r="92" g="92" b="92" a="100" />
+                  <font name="Lucida Grande" size="12">
+                    <color r="0" g="0" b="0" />
+                  </font>
+                </style>
+              </node>
+            </node>
+            <node identifier="id-04c416164b5b4119a65f16c33f6af87f" elementRef="id-08bd50fb047c4fcfbbdb3a6f31da45b3" xsi:type="Element" x="372" y="296" w="120" h="55">
+              <style>
+                <fillColor r="181" g="255" b="255" a="100" />
+                <lineColor r="92" g="92" b="92" a="100" />
+                <font name="Lucida Grande" size="12">
+                  <color r="0" g="0" b="0" />
+                </font>
+              </style>
+            </node>
+          </node>
+          <node identifier="id-40157e5a706543a38f7d37c4209926c4" elementRef="id-b3e9121e61a343f2aec85a2dad5156ca" xsi:type="Element" x="35" y="200" w="240" h="433">
+            <style>
+              <fillColor r="201" g="231" b="183" a="100" />
+              <lineColor r="92" g="92" b="92" a="100" />
+              <font name="Lucida Grande" size="12">
+                <color r="0" g="0" b="0" />
+              </font>
+            </style>
+            <node identifier="id-fd9667240ea44ce6b8cfa817042e787f" elementRef="id-c6777fe207424cb1a02239c84e32b294" xsi:type="Element" x="71" y="332" w="165" h="55">
+              <style>
+                <fillColor r="201" g="231" b="183" a="100" />
+                <lineColor r="92" g="92" b="92" a="100" />
+                <font name="Lucida Grande" size="12">
+                  <color r="0" g="0" b="0" />
+                </font>
+              </style>
+            </node>
+            <node identifier="id-25092fdb35b34724b644838f265b20ec" elementRef="id-149cfc561c3e4a11819bcbd589af1fd1" xsi:type="Element" x="71" y="416" w="171" h="55">
+              <style>
+                <fillColor r="181" g="255" b="255" a="100" />
+                <lineColor r="92" g="92" b="92" a="100" />
+                <font name="Lucida Grande" size="12">
+                  <color r="0" g="0" b="0" />
+                </font>
+              </style>
+            </node>
+          </node>
+        </node>
+        <node identifier="id-62c64e40c8574d9d88f850c999128104" elementRef="id-68aebc5cea0d4badbe4254b745a9fb97" xsi:type="Element" x="888" y="209" w="238" h="550">
+          <style>
+            <fillColor r="255" g="255" b="255" a="100" />
+            <lineColor r="92" g="92" b="92" a="100" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <node identifier="id-9020f259b35d497eb457bd0f295f0e25" elementRef="id-779ce23f39df415b89398d203cfb0500" xsi:type="Element" x="924" y="473" w="180" h="265">
+            <style>
+              <fillColor r="255" g="255" b="255" a="100" />
+              <lineColor r="92" g="92" b="92" a="100" />
+              <font name="Lucida Grande" size="12">
+                <color r="0" g="0" b="0" />
+              </font>
+            </style>
+          </node>
+          <node identifier="id-ff1643a7e02d43d583e24aa5ecec49d5" elementRef="id-1157f19c31874feb80d35261a668d3ef" xsi:type="Element" x="929" y="249" w="156" h="140">
+            <style>
+              <fillColor r="255" g="255" b="255" a="100" />
+              <lineColor r="92" g="92" b="92" a="100" />
+              <font name="Lucida Grande" size="12">
+                <color r="0" g="0" b="0" />
+              </font>
+            </style>
+          </node>
+          <node identifier="id-7aa07fb781b74cd592f17ecb9a1542a7" elementRef="id-4465db5553ca48c9987f2a61a793ae77" xsi:type="Element" x="948" y="281" w="120" h="55">
+            <style>
+              <fillColor r="181" g="255" b="255" a="100" />
+              <lineColor r="92" g="92" b="92" a="100" />
+              <font name="Lucida Grande" size="12">
+                <color r="0" g="0" b="0" />
+              </font>
+            </style>
+          </node>
+          <node identifier="id-c5b03afc16a94069a7c2d3fc0b2ff4ea" elementRef="id-264f38f1f0e54c78990b940830846742" xsi:type="Element" x="948" y="533" w="120" h="55">
+            <style>
+              <fillColor r="181" g="255" b="255" a="100" />
+              <lineColor r="92" g="92" b="92" a="100" />
+              <font name="Lucida Grande" size="12">
+                <color r="0" g="0" b="0" />
+              </font>
+            </style>
+          </node>
+          <node identifier="id-652003d17a7d4c22936acfab72cfbe9a" elementRef="id-372b47e1ab81445ab9aa0e9fa689f35b" xsi:type="Element" x="934" y="665" w="146" h="55">
+            <style>
+              <fillColor r="255" g="255" b="181" a="100" />
+              <lineColor r="92" g="92" b="92" a="100" />
+              <font name="Lucida Grande" size="12">
+                <color r="0" g="0" b="0" />
+              </font>
+            </style>
+          </node>
+        </node>
+        <node identifier="id-6c57c666fb5a4e15952a90d8a29948c9" elementRef="id-50d6e3bca1fd45d398c67c10ef26b33c" xsi:type="Element" x="36" y="648" w="454" h="94">
+          <style>
+            <fillColor r="255" g="255" b="255" a="100" />
+            <lineColor r="92" g="92" b="92" a="100" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <node identifier="id-986b6283fc0b4b6d8463540e25f52892" elementRef="id-100db196ab0740eaba561e31d3057eae" xsi:type="Element" x="60" y="672" w="137" h="55">
+            <style>
+              <fillColor r="255" g="255" b="181" a="100" />
+              <lineColor r="92" g="92" b="92" a="100" />
+              <font name="Lucida Grande" size="12">
+                <color r="0" g="0" b="0" />
+              </font>
+            </style>
+          </node>
+        </node>
+        <node identifier="id-00fedef16d3b40839bf83b8881510ee6" elementRef="id-41ccb6ed51a14783a2bed4b7aa965c1a" xsi:type="Element" x="348" y="674" w="120" h="55">
+          <style>
+            <fillColor r="181" g="255" b="255" a="100" />
+            <lineColor r="92" g="92" b="92" a="100" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+        </node>
+        <node identifier="id-0cd7926dc2e54b4ba79c4e33be6f0114" elementRef="id-76bbf51e391d4d38995457e0567deb4b" xsi:type="Element" x="60" y="554" w="189" h="55">
+          <style>
+            <fillColor r="181" g="255" b="255" a="100" />
+            <lineColor r="92" g="92" b="92" a="100" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+        </node>
+        <node identifier="id-bf929158137e4fec9880625cb6001233" elementRef="id-6ee62f53d9e147b7881142b7f5a5de7a" xsi:type="Element" x="360" y="194" w="143" h="71">
+          <style>
+            <fillColor r="181" g="255" b="255" a="100" />
+            <lineColor r="92" g="92" b="92" a="100" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+        </node>
+        <node identifier="id-3dfecd4a8fc8413c9fd7e95c5df84016" elementRef="id-e240a3e1cfce4341a9290d9f748be678" xsi:type="Element" x="600" y="196" w="217" h="67">
+          <style>
+            <fillColor r="181" g="255" b="255" a="100" />
+            <lineColor r="92" g="92" b="92" a="100" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+        </node>
+        <node identifier="id-701b2b3b24954d5e97f2aca043cc29c0" elementRef="id-0a0a58f004754a0f96ef6113a5c3563f" xsi:type="Element" x="72" y="240" w="166" h="55">
+          <style>
+            <fillColor r="201" g="231" b="183" a="100" />
+            <lineColor r="92" g="92" b="92" a="100" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+        </node>
+        <node identifier="id-143efdc5a268462c87fe05acc379dc9e" xsi:type="Label" x="11" y="792" w="576" h="265">
+          <label xml:lang="pt">Nota de Vista - VP2
+Âmbito - Estrutura lógica e tecnológica do XSYS e integração do SAV e do Repair &amp; Retrieve (R&amp;R) através da Xmiddle.
+
+Principais pressupostos - Considera-se uma Xstation registada na Xmiddle e uma equipa que utiliza a Xoperation-app. Assume-se que o R&amp;Rcore utiliza a interface SERVEX existente.
+
+Omissões - Da Xstation representam-se apenas os elementos necessários à execução local e à comunicação com a Xmiddle. De cada SERVEX representa-se apenas o componente que interage com a Xmiddle.
+
+Relações - O VP4 detalha as responsabilidades da Xmiddle, o VP6 desenvolve a estrutura interna da Xstation e o VP8 descreve como o R&amp;R utiliza as capacidades do XSYS.
+
+Questões em aberto - As capacidades disponibilizadas pela interface SERVEX cobrem todas as operações previstas para o R&amp;R no VP8 ou é necessária alguma extensão ao XSYS?</label>
+          <style>
+            <fillColor r="255" g="255" b="255" a="100" />
+            <lineColor r="92" g="92" b="92" a="100" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+        </node>
+        <node identifier="id-e5aab0b2f77b44089425289e8f6b5004" xsi:type="Label" x="648" y="792" w="300" h="320">
+          <style>
+            <fillColor r="255" g="255" b="255" a="100" />
+            <lineColor r="92" g="92" b="92" a="100" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+        </node>
+        <node identifier="id-73a87a270baa447faf8e659847db6202" xsi:type="Label" x="11" y="1080" w="577" h="109">
+          <label xml:lang="pt">Alterações relativamente à entrega anterior:
+Na nova versão do VP2, delimitámos o XSYS e identificámos os dois serviços externos, o SAV e o R&amp;R. Ligámos cada interface da Xmiddle diretamente aos componentes que a utilizam e mostrámos como o R&amp;R usa a interface SERVEX para reservar e libertar uma Xstation. Identificámos também os eventos e comandos trocados na Xstation, a aplicação das regras LEX e os fluxos de informação e de planos entre o Xmiddle-core e o Xmiddle-smart.</label>
+          <style>
+            <fillColor r="255" g="255" b="255" a="100" />
+            <lineColor r="92" g="92" b="92" a="100" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+        </node>
+        <connection identifier="id-e5a274a3cdfc4c85918a45a4d7e9356d" relationshipRef="id-e8420be0970b439287fd6549c8adbc33" xsi:type="Relationship" source="id-16c0e03f355f457885f4bb13fc43a798" target="id-3dfecd4a8fc8413c9fd7e95c5df84016">
+          <style>
+            <lineColor r="0" g="0" b="0" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="751" y="323" />
+        </connection>
+        <connection identifier="id-65483d10884f4b3889e1b6af46db24d8" relationshipRef="id-40b7fe044f1a4551baf68cabaf6f4da1" xsi:type="Relationship" source="id-04be8a8c451d4ac288bd261cc61d8d8b" target="id-0cd7926dc2e54b4ba79c4e33be6f0114">
+          <style>
+            <lineColor r="0" g="0" b="0" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="419" y="599" />
+        </connection>
+        <connection identifier="id-ed70a66e11e149bea1d1dcf348f22849" relationshipRef="id-250aacb0576a40c6bd1138ea72bc641f" xsi:type="Relationship" source="id-3cb8985232a94bd5a08f2fcfa2c3e59b" target="id-00fedef16d3b40839bf83b8881510ee6">
+          <style>
+            <lineColor r="0" g="0" b="0" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="576" y="708" />
+        </connection>
+        <connection identifier="id-e9927cc959d6468da8a5cd04702a5812" relationshipRef="id-fd83aad90bc5477da99e4295aa49a978" xsi:type="Relationship" source="id-f477665f6db14e81986af1969a455cd9" target="id-7aa07fb781b74cd592f17ecb9a1542a7">
+          <style>
+            <lineColor r="0" g="0" b="0" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="912" y="468" />
+          <bendpoint x="912" y="380" />
+          <bendpoint x="912" y="311" />
+        </connection>
+        <connection identifier="id-48d8902b4edc4aa6acc441794967c972" relationshipRef="id-c5d2309eca0445169ecdf9e0d16bf51a" xsi:type="Relationship" source="id-f477665f6db14e81986af1969a455cd9" target="id-c5b03afc16a94069a7c2d3fc0b2ff4ea">
+          <style>
+            <lineColor r="0" g="0" b="0" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="912" y="492" />
+          <bendpoint x="912" y="563" />
+        </connection>
+        <connection identifier="id-d5a2a3d60b5f478d9eb6603a9b669811" relationshipRef="id-b9323ebaf45e484ca1e1760892583b9e" xsi:type="Relationship" source="id-04c416164b5b4119a65f16c33f6af87f" target="id-16c0e03f355f457885f4bb13fc43a798">
+          <style>
+            <lineColor r="0" g="0" b="0" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+        </connection>
+        <connection identifier="id-70c04ac387714c4ba7068bc70e8b5d69" relationshipRef="id-9d7ac448960a42e3b0585367db0dc264" xsi:type="Relationship" source="id-fd9667240ea44ce6b8cfa817042e787f" target="id-25092fdb35b34724b644838f265b20ec">
+          <style>
+            <lineColor r="0" g="0" b="0" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+        </connection>
+        <connection identifier="id-fe599aba68ee43ec9f1e76069add2e22" relationshipRef="id-f6bd2d5856b0485cbce3a099032b87dd" xsi:type="Relationship" source="id-fd9667240ea44ce6b8cfa817042e787f" target="id-0cd7926dc2e54b4ba79c4e33be6f0114">
+          <style>
+            <lineColor r="0" g="0" b="0" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="48" y="360" />
+          <bendpoint x="48" y="588" />
+        </connection>
+        <connection identifier="id-482ba32180f040118bf43450a0f5d11e" relationshipRef="id-322a94f46f774289bba66283d256f9cb" xsi:type="Relationship" source="id-25092fdb35b34724b644838f265b20ec" target="id-0cd7926dc2e54b4ba79c4e33be6f0114">
+          <style>
+            <lineColor r="0" g="0" b="0" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="96" y="492" />
+          <bendpoint x="96" y="540" />
+        </connection>
+        <connection identifier="id-71e9294040794b7d938b0cfa3abe78e7" relationshipRef="id-63573fcbe7f843a2b0b66b6cd2aeffc5" xsi:type="Relationship" source="id-c5b03afc16a94069a7c2d3fc0b2ff4ea" target="id-652003d17a7d4c22936acfab72cfbe9a">
+          <style>
+            <lineColor r="0" g="0" b="0" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+        </connection>
+        <connection identifier="id-8186c2061c8940d19325679256f9a02d" relationshipRef="id-e38de85f2d7a44bd88b8a66b46a8eff4" xsi:type="Relationship" source="id-00fedef16d3b40839bf83b8881510ee6" target="id-986b6283fc0b4b6d8463540e25f52892">
+          <style>
+            <lineColor r="0" g="0" b="0" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+        </connection>
+        <connection identifier="id-10b3cf9496ae4ad5b6da228a51596a4e" relationshipRef="id-343e6d2e699648b9b11cb9699b406762" xsi:type="Relationship" source="id-0cd7926dc2e54b4ba79c4e33be6f0114" target="id-25092fdb35b34724b644838f265b20ec">
+          <style>
+            <lineColor r="0" g="0" b="0" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="228" y="516" />
+        </connection>
+        <connection identifier="id-0a0c2c0732da4f5d8bdaa3c6157b2aa9" relationshipRef="id-326ca805d7384a11967c615c360ff076" xsi:type="Relationship" source="id-bf929158137e4fec9880625cb6001233" target="id-04c416164b5b4119a65f16c33f6af87f">
+          <style>
+            <lineColor r="0" g="0" b="0" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+        </connection>
+        <connection identifier="id-2bacd3c68de040cda9578bc9f28e90d5" relationshipRef="id-940c535a84bd4dbda935b4c235851615" xsi:type="Relationship" source="id-3dfecd4a8fc8413c9fd7e95c5df84016" target="id-16c0e03f355f457885f4bb13fc43a798">
+          <style>
+            <lineColor r="0" g="0" b="0" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="624" y="323" />
+        </connection>
+        <connection identifier="id-bbac75ceec774ddd888c389eb422641e" relationshipRef="id-cf1b856484224ceab917c14e77f44547" xsi:type="Relationship" source="id-701b2b3b24954d5e97f2aca043cc29c0" target="id-fd9667240ea44ce6b8cfa817042e787f">
+          <style>
+            <lineColor r="0" g="0" b="0" />
+            <font name="Lucida Grande" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+        </connection>
+      </view>
+    </diagrams>
+  </views>
+</model>
